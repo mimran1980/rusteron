@@ -1,11 +1,16 @@
 # Rusteron
 
-> ## 📢 Important Notice: Project Has Moved
-
-> This repository has been relocated and is now officially hosted at:
-> ### **[https://github.com/gsrxyz/rusteron](https://github.com/gsrxyz/rusteron)**
+> ## ergo-aeron: an independent fork of rusteron
 >
-> The project is now proudly sponsored by **GSR**. I will continue to be the active developer on this project, with future commits made under my work handle.
+> **[ergo-aeron](https://github.com/mimran1980/ergo-aeron)** is my independent fork and redesign of rusteron, for Aeron's
+> client, Archive client and media driver. I recommend it for new projects. It is not affiliated with GSR or endorsed by it.
+> If rusteron works for you, you can stay on it: most method names and signatures are the same.
+>
+> - [Migrating from rusteron](https://mimran1980.github.io/ergo-aeron/docs/migrating_from_rusteron.html)
+> - [The ergo-aeron book](https://mimran1980.github.io/ergo-aeron/)
+> - [ergo-aeron on crates.io](https://crates.io/crates/ergo-aeron)
+>
+> Still using rusteron? Its latest code is at **[gsrxyz/rusteron](https://github.com/gsrxyz/rusteron)**.
 
 [![Crates.io](https://img.shields.io/crates/v/rusteron-archive)](https://crates.io/crates/rusteron-archive)
 [![github-ci](https://github.com/mimran1980/rusteron/actions/workflows/ci.yml/badge.svg)](https://github.com/mimran1980/rusteron/actions/workflows/ci.yml)
